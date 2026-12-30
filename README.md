@@ -4,6 +4,7 @@
 [![Vue 3](https://img.shields.io/badge/Vue.js-3.5-4FC08D?logo=vue.js)](https://vuejs.org/)
 [![Vite](https://img.shields.io/badge/Vite-6.0-646CFF?logo=vite)](https://vitejs.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?logo=typescript)](https://www.typescriptlang.org/)
+<a href="https://deepwiki.com/angelospk/enosi-ext"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></a>
 
 Μια προηγμένη επέκταση περιηγητή (browser extension) σχεδιασμένη αποκλειστικά για την πλατφόρμα του ΟΠΕΚΕΠΕ (ΕΑΕ 2024). Το **ΟΣΔΕ Helper** λειτουργεί ως ο προσωπικός σας βοηθός, αυτοματοποιώντας διαδικασίες, βελτιώνοντας την αναζήτηση και προσφέροντας εργαλεία που λείπουν από την επίσημη εφαρμογή.
 
